@@ -11,7 +11,7 @@ pub const IMAGE_FORMATS: &[&str] = &[
 #[macro_export]
 macro_rules! include_dist {
     ($name:expr) => {
-        include_bytes!(concat!(env!("CARGO_MANIFEST_DIR"), "/../dist/", $name))
+        include_bytes!(concat!(env!("CARGO_MANIFEST_DIR"), "/../../dist/", $name))
     };
 }
 

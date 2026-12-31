@@ -1,38 +1,38 @@
 [workspace]
 resolver = "2"
-default-members = ["mslicer"]
+default-members = ["crates/mslicer"]
 members = [
     "assets/asset_data",
     "assets/asset_macro",
-    "common",
+    "crates/common",
     "dist/msla_format",
-    "experimental",
-    "format/ctb_format",
-    "format/goo_format",
-    "format/mesh_format",
-    "format/nanodlp_format",
-    "format/raster_format",
-    "mslicer",
-    "remote_print",
-    "geometry",
-    "tools",
-    "slicer",
+    "crates/experimental",
+    "crates/ctb_format",
+    "crates/goo_format",
+    "crates/mesh_format",
+    "crates/nanodlp_format",
+    "crates/raster_format",
+    "crates/mslicer",
+    "crates/remote_print",
+    "crates/geometry",
+    "crates/tools",
+    "crates/slicer",
 ]
 
 [workspace.dependencies]
 asset_data = { path = "assets/asset_data" }
 asset_macro = { path = "assets/asset_macro" }
-common = { path = "common" }
-ctb_format = { path = "format/ctb_format" }
-experimental = { path = "experimental" }
-goo_format = { path = "format/goo_format" }
-mesh_format = { path = "format/mesh_format" }
-nanodlp_format = { path = "format/nanodlp_format" }
-raster_format = { path = "format/raster_format" }
-remote_print = { path = "remote_print" }
-geometry = { path = "geometry" }
-slicer = { path = "slicer" }
-tools = { path = "tools" }
+common = { path = "crates/common" }
+ctb_format = { path = "crates/ctb_format" }
+experimental = { path = "crates/experimental" }
+goo_format = { path = "crates/goo_format" }
+mesh_format = { path = "crates/mesh_format" }
+nanodlp_format = { path = "crates/nanodlp_format" }
+raster_format = { path = "crates/raster_format" }
+remote_print = { path = "crates/remote_print" }
+geometry = { path = "crates/geometry" }
+slicer = { path = "crates/slicer" }
+tools = { path = "crates/tools" }
 
 ab_glyph = "0.2.32"
 aes = "0.8.4"
